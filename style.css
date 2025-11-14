@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+}
+
+body {
+  background-color: #222222;
+}
+
+.section {
+  width: 100%;
+}
+
+.box {
+  width: 100%;
+  display: flex;
+
+  text-align: center;
+  margin-top: 15rem;
+}
+h1 {
+  color: #d4d1d1;
+  font-size: 5rem;
+}
+
+.button {
+  width: 100%;
+}
+
+button {
+  margin-left: 20px;
+  font-size: 2rem;
+  padding: 0.5rem 3rem;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+}
